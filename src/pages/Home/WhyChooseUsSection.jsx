@@ -4,7 +4,7 @@ const WhyChooseUsSection = () => {
       <div className="max-w-7xl mx-auto px-4 md:px-6">
         {/* Main Heading */}
         <div className="mb-12">
-          <h2 className="text-3xl md:text-5xl font-bold text-gray-900 leading-tight text-left">
+          <h2 data-aos="fade-right" className="text-3xl md:text-5xl font-bold text-gray-900 leading-tight text-left">
             Why find your VA<strong className="text-red-500"> with us?</strong>
           </h2>
         </div>
@@ -12,7 +12,7 @@ const WhyChooseUsSection = () => {
         {/* Three-Column Content */}
         <div className="flex flex-col md:flex-row gap-12 md:gap-8 items-start">
           {/* Column 1: Strategic & Innovative Content */}
-          <div className="flex-1 space-y-8">
+          <div data-aos ="fade-up-right" className="flex-1 space-y-8">
             <div>
               <h3 className="text-2xl font-bold text-gray-900 mb-2">Strategic</h3>
               <p className="text-lg text-gray-700">
@@ -28,7 +28,7 @@ const WhyChooseUsSection = () => {
           </div>
 
           {/* Column 2: Humanistic Content */}
-          <div className="flex-1 space-y-8">
+          <div data-aos ="fade-down-right" className="flex-1 space-y-8">
             <div>
               <h3 className="text-2xl font-bold text-gray-900 mb-2">Humanistic</h3>
               <p className="text-lg text-gray-700">
@@ -38,7 +38,7 @@ const WhyChooseUsSection = () => {
           </div>
 
           {/* Column 3: Image */}
-          <div className="flex-1">
+          <div data-aos ="fade-up-left"  className="flex-1">
             <img
               src="https://assets.cdn.filesafe.space/LqTUmErkPAvVrppoLz9a/media/67f3854ff10fee6160b6e852.jpeg"
               alt="Woman smiling on a couch"

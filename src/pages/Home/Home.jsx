@@ -66,7 +66,7 @@ const Home = () => {
   }, [])
 
   return (
-    <div className="min-h-screen">
+    <div className="min-h-screen overflow-hidden">
       <HeroSection />
       <ClientLogos />
       <AdminProblemSection />

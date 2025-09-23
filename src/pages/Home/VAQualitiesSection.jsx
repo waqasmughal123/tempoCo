@@ -8,11 +8,11 @@ const VAQualitiesSection = () => {
         <div className="bg-[#f8b87b] rounded-[50px] border border-gray-200 p-8 md:p-12 lg:p-16">
           <div className="flex flex-col md:flex-row items-center justify-between gap-12 md:gap-20">
             {/* Left Column: Main Message, Image, and Button */}
-            <div className="flex-1 text-center md:text-left space-y-8">
-              <h2 className="text-xl md:text-2xl font-bold text-gray-900 leading-tight">
+            <div data-aos="fade-right" className="flex-1 text-center md:text-left space-y-8">
+              <h2 data-aos="fade-up" className="text-xl md:text-2xl font-bold text-gray-900 leading-tight">
                 At Tempo Co, we carefully match you with a VA who aligns perfectly with your business needs and goals. Our rigorous recruitment process ensures you receive a skilled, experienced, and reliable professional ready to help you scale and succeed.
               </h2>
-              <div className="my-6">
+              <div data-aos="zoom-in" className="my-6">
                 <img
                   src={myImage}
                   alt="A person holding a light bulb over their head while working at a desk."
@@ -30,11 +30,11 @@ const VAQualitiesSection = () => {
             </div>
 
             {/* Right Column: Key VA Qualities */}
-            <div className="flex-1 text-left space-y-8">
-              <h3 className="text-xl md:text-2xl font-bold text-gray-900 mb-4">
+            <div data-aos="fade-left" className="flex-1 text-left space-y-8">
+              <h3 data-aos="fade-up" className="text-xl md:text-2xl font-bold text-gray-900 mb-4">
                 Our VAs:
               </h3>
-              <div className="space-y-6">
+              <div data-aos="zoom-in" className="space-y-6">
                 <div>
                   <p className="font-bold text-gray-900">Experienced Professionals</p>
                   <p className="text-gray-700 mt-1">Our VAs come with years of hands-on experience, ensuring your business is supported by individuals who know how to get results.</p>

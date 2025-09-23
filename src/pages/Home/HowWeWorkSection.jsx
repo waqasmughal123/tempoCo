@@ -2,7 +2,7 @@ const HowWeWorkSection = () => {
   return (
     <section className="pt-0 pb-12 md:pb-20 bg-white">
       <div className="max-w-7xl mx-auto px-4 md:px-6 text-center">
-        <h2 className="text-3xl md:text-4xl font-bold text-[#ea5050] leading-tight mb-12">
+        <h2 data-aos ="fade-right" className="text-3xl md:text-4xl font-bold text-[#ea5050] leading-tight mb-12">
           How we work
         </h2>
 
@@ -11,7 +11,7 @@ const HowWeWorkSection = () => {
           <div className="hidden md:block absolute top-12 left-1/2 w-11/12 transform -translate-x-1/2 h-0.5 bg-black"></div>
 
           {/* Step 1: Call */}
-          <div className="relative z-10 w-full md:w-1/5 flex flex-col items-center text-center px-2">
+          <div data-aos ="fade-right" className="relative z-10 w-full md:w-1/5 flex flex-col items-center text-center px-2">
             <div className="relative w-16 h-16 mb-6 flex items-center justify-center">
               <div className="absolute w-16 h-16 bg-[#F8B87B] rounded-full"></div>
               <span className="relative z-10 text-xl font-bold text-white">1</span>
@@ -32,7 +32,7 @@ const HowWeWorkSection = () => {
           </div>
 
           {/* Step 2: Match VA */}
-          <div className="relative z-10 w-full md:w-1/5 flex flex-col items-center text-center px-2">
+          <div data-aos ="fade-up-right" className="relative z-10 w-full md:w-1/5 flex flex-col items-center text-center px-2">
             <div className="relative w-16 h-16 mb-6 flex items-center justify-center">
               <div className="absolute w-16 h-16 bg-[#F8B87B] rounded-full"></div>
               <span className="relative z-10 text-xl font-bold text-white">2</span>
@@ -53,7 +53,7 @@ const HowWeWorkSection = () => {
           </div>
 
           {/* Step 3: Bespoke Strategy Session */}
-          <div className="relative z-10 w-full md:w-1/5 flex flex-col items-center text-center px-2">
+          <div data-aos ="zoom-in" className="relative z-10 w-full md:w-1/5 flex flex-col items-center text-center px-2">
             <div className="relative w-16 h-16 mb-6 flex items-center justify-center">
               <div className="absolute w-16 h-16 bg-[#F8B87B] rounded-full"></div>
               <span className="relative z-10 text-xl font-bold text-white">3</span>
@@ -74,7 +74,7 @@ const HowWeWorkSection = () => {
           </div>
 
           {/* Step 4: Onboarding */}
-          <div className="relative z-10 w-full md:w-1/5 flex flex-col items-center text-center px-2">
+          <div data-aos ="fade-up-left" className="relative z-10 w-full md:w-1/5 flex flex-col items-center text-center px-2">
             <div className="relative w-16 h-16 mb-6 flex items-center justify-center">
               <div className="absolute w-16 h-16 bg-[#F8B87B] rounded-full"></div>
               <span className="relative z-10 text-xl font-bold text-white">4</span>
@@ -95,7 +95,7 @@ const HowWeWorkSection = () => {
           </div>
 
           {/* Step 5: Ongoing Support */}
-          <div className="relative z-10 w-full md:w-1/5 flex flex-col items-center text-center px-2">
+          <div data-aos ="fade-left" className="relative z-10 w-full md:w-1/5 flex flex-col items-center text-center px-2">
             <div className="relative w-16 h-16 mb-6 flex items-center justify-center">
               <div className="absolute w-16 h-16 bg-[#F8B87B] rounded-full"></div>
               <span className="relative z-10 text-xl font-bold text-white">5</span>

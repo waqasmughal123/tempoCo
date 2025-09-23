@@ -4,8 +4,8 @@ const AdminProblemSection = () => {
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <div className="flex flex-col md:flex-row items-center justify-between gap-12">
           {/* Left Column: Heading and Image */}
-          <div className="flex-1 text-center md:text-left space-y-6">
-            <h2 className="text-3xl md:text-4xl font-bold text-red-500">
+          <div data-aos="fade-right" className="flex-1 text-center md:text-left space-y-6">
+            <h2 data-aos="fade-up" className="text-3xl md:text-4xl font-bold text-red-500">
               <strong>Too much admin, not enough time?</strong>
             </h2>
             <img
@@ -16,8 +16,8 @@ const AdminProblemSection = () => {
           </div>
 
           {/* Right Column: Text and Button */}
-          <div className="flex-1 text-center md:text-left space-y-8">
-            <p className="text-xl text-gray-700">
+          <div data-aos="fade-left"  className="flex-1 text-center md:text-left space-y-8">
+            <p data-aos="zoom-in" className="text-xl text-gray-700">
               We match busy tradies, coaches, and service providers with high-performing VAs so you can finally stop working after hours.
             </p>
             <a

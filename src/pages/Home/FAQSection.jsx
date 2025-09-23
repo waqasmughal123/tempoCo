@@ -53,9 +53,9 @@ const FAQSection = () => {
   return (
     <section className="pt-10 pb-16 bg-white">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-        <p className="text-lg text-[#F8B370] mb-2">STILL NOT SURE?</p>
-        <h2 className="text-4xl font-bold text-[#F63D68] mb-6">Frequently Asked Questions</h2>
-        <p className="text-gray-700 mb-12">
+        <p data-aos ="fade-right" className="text-lg text-[#F8B370] mb-2">STILL NOT SURE?</p>
+        <h2 data-aos ="zoom-in"  className="text-4xl font-bold text-[#F63D68] mb-6">Frequently Asked Questions</h2>
+        <p data-aos ="fade-left" className="text-gray-700 mb-12">
           If you can't find the information you need, just <a href="#" className="text-blue-700 "> reach out </a> to us , and one of our friendly team members will get back to you within one business day.
         </p>
 
