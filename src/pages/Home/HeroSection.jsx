@@ -30,7 +30,7 @@ const HeroSection = () => {
 
       {/* Feature Cards Section within the main section */}
       <div className="max-w-6xl mx-auto mt-0 px-6 lg:px-8">
-        <section className="bg-[#ea5050] pt-10 pb-12 md:pb-10 px-4">
+        <section  className="bg-[#ea5050] pt-10 pb-12 md:pb-10 px-4">
           <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12 h-[300px] ">
 
             {/* Feature Card 1 */}
